@@ -1,0 +1,132 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-11",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261211_NYR_DET",
+      "status": "final",
+      "result": "ot",
+      "home": "DET",
+      "away": "NYR",
+      "teams": {
+        "DET": {
+          "p": [
+            0,
+            3,
+            1
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 4,
+          "ga": 5
+        },
+        "NYR": {
+          "p": [
+            3,
+            1,
+            0
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 5,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261211_CGY_PHI",
+      "status": "final",
+      "result": "reg",
+      "home": "PHI",
+      "away": "CGY",
+      "teams": {
+        "PHI": {
+          "p": [
+            2,
+            1,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 0
+        },
+        "CGY": {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 0,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261211_NYI_CAR",
+      "status": "final",
+      "result": "ot",
+      "home": "CAR",
+      "away": "NYI",
+      "teams": {
+        "CAR": {
+          "p": [
+            1,
+            0,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        },
+        "NYI": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261211_LAK_SJS",
+      "status": "final",
+      "result": "reg",
+      "home": "SJS",
+      "away": "LAK",
+      "teams": {
+        "SJS": {
+          "p": [
+            1,
+            2,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 2
+        },
+        "LAK": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 5
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

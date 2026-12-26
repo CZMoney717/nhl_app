@@ -1,0 +1,287 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-20",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261220_OTT_CHI",
+      "status": "final",
+      "result": "reg",
+      "home": "CHI",
+      "away": "OTT",
+      "teams": {
+        "CHI": {
+          "p": [
+            0,
+            0,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 5
+        },
+        "OTT": {
+          "p": [
+            2,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261220_PHI_BOS",
+      "status": "final",
+      "result": "reg",
+      "home": "BOS",
+      "away": "PHI",
+      "teams": {
+        "BOS": {
+          "p": [
+            1,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 4
+        },
+        "PHI": {
+          "p": [
+            2,
+            1,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 1
+        }
+      }
+    },
+    {
+      "game_id": "20261220_TBL_DET",
+      "status": "final",
+      "result": "reg",
+      "home": "DET",
+      "away": "TBL",
+      "teams": {
+        "DET": {
+          "p": [
+            0,
+            2,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 1
+        },
+        "TBL": {
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261220_DAL_WPG",
+      "status": "final",
+      "result": "reg",
+      "home": "WPG",
+      "away": "DAL",
+      "teams": {
+        "WPG": {
+          "p": [
+            0,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 5
+        },
+        "DAL": {
+          "p": [
+            2,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261220_LAK_BUF",
+      "status": "final",
+      "result": "reg",
+      "home": "BUF",
+      "away": "LAK",
+      "teams": {
+        "BUF": {
+          "p": [
+            1,
+            1,
+            3
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 2
+        },
+        "LAK": {
+          "p": [
+            1,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 5
+        }
+      }
+    },
+    {
+      "game_id": "20261220_NSH_NJD",
+      "status": "final",
+      "result": "reg",
+      "home": "NJD",
+      "away": "NSH",
+      "teams": {
+        "NJD": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        },
+        "NSH": {
+          "p": [
+            0,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261220_NYR_NYI",
+      "status": "final",
+      "result": "ot",
+      "home": "NYI",
+      "away": "NYR",
+      "teams": {
+        "NYI": {
+          "p": [
+            0,
+            2,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        },
+        "NYR": {
+          "p": [
+            1,
+            1,
+            1
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261220_ANA_EDM",
+      "status": "final",
+      "result": "reg",
+      "home": "EDM",
+      "away": "ANA",
+      "teams": {
+        "EDM": {
+          "p": [
+            0,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        },
+        "ANA": {
+          "p": [
+            0,
+            1,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261220_SEA_COL",
+      "status": "final",
+      "result": "ot",
+      "home": "COL",
+      "away": "SEA",
+      "teams": {
+        "COL": {
+          "p": [
+            1,
+            2,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 5,
+          "ga": 4
+        },
+        "SEA": {
+          "p": [
+            2,
+            0,
+            2
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 4,
+          "ga": 5
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

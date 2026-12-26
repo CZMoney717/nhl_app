@@ -1,0 +1,132 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-13",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261213_BOS_CAR",
+      "status": "final",
+      "result": "reg",
+      "home": "CAR",
+      "away": "BOS",
+      "teams": {
+        "CAR": {
+          "p": [
+            1,
+            2,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 1
+        },
+        "BOS": {
+          "p": [
+            1,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261213_CBJ_NYR",
+      "status": "final",
+      "result": "reg",
+      "home": "NYR",
+      "away": "CBJ",
+      "teams": {
+        "NYR": {
+          "p": [
+            0,
+            1,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 1
+        },
+        "CBJ": {
+          "p": [
+            1,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261213_ANA_TOR",
+      "status": "final",
+      "result": "reg",
+      "home": "TOR",
+      "away": "ANA",
+      "teams": {
+        "TOR": {
+          "p": [
+            1,
+            0,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        },
+        "ANA": {
+          "p": [
+            1,
+            2,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261213_TBL_STL",
+      "status": "final",
+      "result": "reg",
+      "home": "STL",
+      "away": "TBL",
+      "teams": {
+        "STL": {
+          "p": [
+            2,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 7
+        },
+        "TBL": {
+          "p": [
+            1,
+            4,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 7,
+          "ga": 2
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

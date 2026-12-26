@@ -1,0 +1,163 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-14",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261214_BUF_OTT",
+      "status": "final",
+      "result": "ot",
+      "home": "OTT",
+      "away": "BUF",
+      "teams": {
+        "OTT": {
+          "p": [
+            2,
+            1,
+            0
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        },
+        "BUF": {
+          "p": [
+            0,
+            2,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261214_FLA_PHI",
+      "status": "final",
+      "result": "so",
+      "home": "PHI",
+      "away": "FLA",
+      "teams": {
+        "PHI": {
+          "p": [
+            1,
+            2,
+            0
+          ],
+          "ot": 0,
+          "so": 1,
+          "gf": 4,
+          "ga": 3
+        },
+        "FLA": {
+          "p": [
+            0,
+            1,
+            2
+          ],
+          "ot": 0,
+          "so": 0,
+          "gf": 3,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261214_EDM_MTL",
+      "status": "final",
+      "result": "reg",
+      "home": "MTL",
+      "away": "EDM",
+      "teams": {
+        "MTL": {
+          "p": [
+            3,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 1
+        },
+        "EDM": {
+          "p": [
+            1,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261214_UTA_COL",
+      "status": "final",
+      "result": "ot",
+      "home": "COL",
+      "away": "UTA",
+      "teams": {
+        "COL": {
+          "p": [
+            0,
+            1,
+            1
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        },
+        "UTA": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261214_VAN_SJS",
+      "status": "final",
+      "result": "reg",
+      "home": "SJS",
+      "away": "VAN",
+      "teams": {
+        "SJS": {
+          "p": [
+            2,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 2
+        },
+        "VAN": {
+          "p": [
+            1,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 5
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

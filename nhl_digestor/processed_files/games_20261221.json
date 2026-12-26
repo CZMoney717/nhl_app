@@ -1,0 +1,163 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-21",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261221_WSH_TOR",
+      "status": "final",
+      "result": "reg",
+      "home": "TOR",
+      "away": "WSH",
+      "teams": {
+        "TOR": {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 0,
+          "ga": 3
+        },
+        "WSH": {
+          "p": [
+            0,
+            2,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 0
+        }
+      }
+    },
+    {
+      "game_id": "20261221_STL_FLA",
+      "status": "final",
+      "result": "reg",
+      "home": "FLA",
+      "away": "STL",
+      "teams": {
+        "FLA": {
+          "p": [
+            2,
+            2,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 7
+        },
+        "STL": {
+          "p": [
+            3,
+            1,
+            3
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 7,
+          "ga": 5
+        }
+      }
+    },
+    {
+      "game_id": "20261221_CBJ_PHI",
+      "status": "final",
+      "result": "ot",
+      "home": "PHI",
+      "away": "CBJ",
+      "teams": {
+        "PHI": {
+          "p": [
+            1,
+            2,
+            0
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        },
+        "CBJ": {
+          "p": [
+            0,
+            1,
+            2
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261221_UTA_VAN",
+      "status": "final",
+      "result": "reg",
+      "home": "VAN",
+      "away": "UTA",
+      "teams": {
+        "VAN": {
+          "p": [
+            1,
+            2,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 1
+        },
+        "UTA": {
+          "p": [
+            0,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 5
+        }
+      }
+    },
+    {
+      "game_id": "20261221_CAR_VGK",
+      "status": "final",
+      "result": "reg",
+      "home": "VGK",
+      "away": "CAR",
+      "teams": {
+        "VGK": {
+          "p": [
+            3,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 1
+        },
+        "CAR": {
+          "p": [
+            0,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 4
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

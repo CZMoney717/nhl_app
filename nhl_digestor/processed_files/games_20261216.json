@@ -1,0 +1,132 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-16",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261216_NYR_PHI",
+      "status": "final",
+      "result": "reg",
+      "home": "PHI",
+      "away": "NYR",
+      "teams": {
+        "PHI": {
+          "p": [
+            2,
+            1,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 2
+        },
+        "NYR": {
+          "p": [
+            0,
+            0,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261216_NYI_COL",
+      "status": "final",
+      "result": "reg",
+      "home": "COL",
+      "away": "NYI",
+      "teams": {
+        "COL": {
+          "p": [
+            1,
+            2,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 3
+        },
+        "NYI": {
+          "p": [
+            1,
+            0,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 5
+        }
+      }
+    },
+    {
+      "game_id": "20261216_VAN_ANA",
+      "status": "final",
+      "result": "reg",
+      "home": "ANA",
+      "away": "VAN",
+      "teams": {
+        "ANA": {
+          "p": [
+            1,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 2
+        },
+        "VAN": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261216_SJS_VGK",
+      "status": "final",
+      "result": "so",
+      "home": "VGK",
+      "away": "SJS",
+      "teams": {
+        "VGK": {
+          "p": [
+            2,
+            1,
+            0
+          ],
+          "ot": 0,
+          "so": 0,
+          "gf": 3,
+          "ga": 4
+        },
+        "SJS": {
+          "p": [
+            1,
+            1,
+            1
+          ],
+          "ot": 0,
+          "so": 1,
+          "gf": 4,
+          "ga": 3
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

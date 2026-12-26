@@ -1,0 +1,349 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-15",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261215_FLA_BOS",
+      "status": "final",
+      "result": "ot",
+      "home": "BOS",
+      "away": "FLA",
+      "teams": {
+        "BOS": {
+          "p": [
+            1,
+            0,
+            2
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        },
+        "FLA": {
+          "p": [
+            2,
+            0,
+            1
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261215_CGY_BUF",
+      "status": "final",
+      "result": "ot",
+      "home": "BUF",
+      "away": "CGY",
+      "teams": {
+        "BUF": {
+          "p": [
+            1,
+            1,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        },
+        "CGY": {
+          "p": [
+            0,
+            0,
+            3
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261215_NYR_NJD",
+      "status": "final",
+      "result": "reg",
+      "home": "NJD",
+      "away": "NYR",
+      "teams": {
+        "NJD": {
+          "p": [
+            2,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        },
+        "NYR": {
+          "p": [
+            0,
+            0,
+            3
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261215_TBL_PIT",
+      "status": "final",
+      "result": "reg",
+      "home": "PIT",
+      "away": "TBL",
+      "teams": {
+        "PIT": {
+          "p": [
+            2,
+            2,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 6,
+          "ga": 2
+        },
+        "TBL": {
+          "p": [
+            0,
+            1,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 6
+        }
+      }
+    },
+    {
+      "game_id": "20261215_CAR_CBJ",
+      "status": "final",
+      "result": "reg",
+      "home": "CBJ",
+      "away": "CAR",
+      "teams": {
+        "CBJ": {
+          "p": [
+            2,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 8
+        },
+        "CAR": {
+          "p": [
+            4,
+            2,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 8,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261215_LAK_DET",
+      "status": "final",
+      "result": "reg",
+      "home": "DET",
+      "away": "LAK",
+      "teams": {
+        "DET": {
+          "p": [
+            0,
+            3,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 0
+        },
+        "LAK": {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 0,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261215_WPG_STL",
+      "status": "final",
+      "result": "so",
+      "home": "STL",
+      "away": "WPG",
+      "teams": {
+        "STL": {
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "ot": 0,
+          "so": 0,
+          "gf": 1,
+          "ga": 2
+        },
+        "WPG": {
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "ot": 0,
+          "so": 1,
+          "gf": 2,
+          "ga": 1
+        }
+      }
+    },
+    {
+      "game_id": "20261215_SEA_NSH",
+      "status": "final",
+      "result": "reg",
+      "home": "NSH",
+      "away": "SEA",
+      "teams": {
+        "NSH": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 8
+        },
+        "SEA": {
+          "p": [
+            2,
+            2,
+            4
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 8,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261215_TOR_MIN",
+      "status": "final",
+      "result": "ot",
+      "home": "MIN",
+      "away": "TOR",
+      "teams": {
+        "MIN": {
+          "p": [
+            1,
+            0,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        },
+        "TOR": {
+          "p": [
+            2,
+            0,
+            0
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261215_NYI_UTA",
+      "status": "final",
+      "result": "ot",
+      "home": "UTA",
+      "away": "NYI",
+      "teams": {
+        "UTA": {
+          "p": [
+            0,
+            2,
+            0
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        },
+        "NYI": {
+          "p": [
+            1,
+            0,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261215_WSH_DAL",
+      "status": "final",
+      "result": "reg",
+      "home": "DAL",
+      "away": "WSH",
+      "teams": {
+        "DAL": {
+          "p": [
+            1,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 3
+        },
+        "WSH": {
+          "p": [
+            0,
+            2,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 1
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

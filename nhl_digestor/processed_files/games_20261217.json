@@ -1,0 +1,256 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-17",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261217_STL_BOS",
+      "status": "final",
+      "result": "reg",
+      "home": "BOS",
+      "away": "STL",
+      "teams": {
+        "BOS": {
+          "p": [
+            0,
+            2,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 3,
+          "ga": 5
+        },
+        "STL": {
+          "p": [
+            3,
+            2,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261217_CGY_TBL",
+      "status": "final",
+      "result": "ot",
+      "home": "TBL",
+      "away": "CGY",
+      "teams": {
+        "TBL": {
+          "p": [
+            1,
+            0,
+            2
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        },
+        "CGY": {
+          "p": [
+            0,
+            3,
+            0
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261217_LAK_PIT",
+      "status": "final",
+      "result": "ot",
+      "home": "PIT",
+      "away": "LAK",
+      "teams": {
+        "PIT": {
+          "p": [
+            2,
+            0,
+            0
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        },
+        "LAK": {
+          "p": [
+            1,
+            0,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261217_DET_WSH",
+      "status": "final",
+      "result": "reg",
+      "home": "WSH",
+      "away": "DET",
+      "teams": {
+        "WSH": {
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 4
+        },
+        "DET": {
+          "p": [
+            2,
+            0,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 1
+        }
+      }
+    },
+    {
+      "game_id": "20261217_SEA_CBJ",
+      "status": "final",
+      "result": "ot",
+      "home": "CBJ",
+      "away": "SEA",
+      "teams": {
+        "CBJ": {
+          "p": [
+            1,
+            2,
+            0
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        },
+        "SEA": {
+          "p": [
+            1,
+            1,
+            1
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261217_TOR_NJD",
+      "status": "final",
+      "result": "reg",
+      "home": "NJD",
+      "away": "TOR",
+      "teams": {
+        "NJD": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 1
+        },
+        "TOR": {
+          "p": [
+            0,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261217_DAL_EDM",
+      "status": "final",
+      "result": "reg",
+      "home": "EDM",
+      "away": "DAL",
+      "teams": {
+        "EDM": {
+          "p": [
+            2,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 1
+        },
+        "DAL": {
+          "p": [
+            0,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 5
+        }
+      }
+    },
+    {
+      "game_id": "20261217_CAR_UTA",
+      "status": "final",
+      "result": "reg",
+      "home": "UTA",
+      "away": "CAR",
+      "teams": {
+        "UTA": {
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 0
+        },
+        "CAR": {
+          "p": [
+            0,
+            0,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 0,
+          "ga": 1
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

@@ -1,0 +1,287 @@
+{
+  "source": "ESPN",
+  "date": "2026-12-19",
+  "season_type": "regular",
+  "games": [
+    {
+      "game_id": "20261219_BOS_NJD",
+      "status": "final",
+      "result": "reg",
+      "home": "NJD",
+      "away": "BOS",
+      "teams": {
+        "NJD": {
+          "p": [
+            2,
+            2,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 2
+        },
+        "BOS": {
+          "p": [
+            1,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 5
+        }
+      }
+    },
+    {
+      "game_id": "20261219_CGY_FLA",
+      "status": "final",
+      "result": "reg",
+      "home": "FLA",
+      "away": "CGY",
+      "teams": {
+        "FLA": {
+          "p": [
+            3,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 1
+        },
+        "CGY": {
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261219_UTA_EDM",
+      "status": "final",
+      "result": "ot",
+      "home": "EDM",
+      "away": "UTA",
+      "teams": {
+        "EDM": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 3,
+          "ga": 2
+        },
+        "UTA": {
+          "p": [
+            0,
+            0,
+            2
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 2,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261219_TBL_TOR",
+      "status": "final",
+      "result": "reg",
+      "home": "TOR",
+      "away": "TBL",
+      "teams": {
+        "TOR": {
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 5
+        },
+        "TBL": {
+          "p": [
+            2,
+            1,
+            2
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 1
+        }
+      }
+    },
+    {
+      "game_id": "20261219_STL_WSH",
+      "status": "final",
+      "result": "reg",
+      "home": "WSH",
+      "away": "STL",
+      "teams": {
+        "WSH": {
+          "p": [
+            0,
+            1,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 5
+        },
+        "STL": {
+          "p": [
+            0,
+            1,
+            4
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 5,
+          "ga": 2
+        }
+      }
+    },
+    {
+      "game_id": "20261219_LAK_CBJ",
+      "status": "final",
+      "result": "so",
+      "home": "CBJ",
+      "away": "LAK",
+      "teams": {
+        "CBJ": {
+          "p": [
+            1,
+            0,
+            4
+          ],
+          "ot": 0,
+          "so": 1,
+          "gf": 6,
+          "ga": 5
+        },
+        "LAK": {
+          "p": [
+            2,
+            1,
+            2
+          ],
+          "ot": 0,
+          "so": 0,
+          "gf": 5,
+          "ga": 6
+        }
+      }
+    },
+    {
+      "game_id": "20261219_MTL_MIN",
+      "status": "final",
+      "result": "ot",
+      "home": "MIN",
+      "away": "MTL",
+      "teams": {
+        "MIN": {
+          "p": [
+            0,
+            1,
+            2
+          ],
+          "ot": 0,
+          "so": null,
+          "gf": 3,
+          "ga": 4
+        },
+        "MTL": {
+          "p": [
+            2,
+            0,
+            1
+          ],
+          "ot": 1,
+          "so": null,
+          "gf": 4,
+          "ga": 3
+        }
+      }
+    },
+    {
+      "game_id": "20261219_DAL_WPG",
+      "status": "final",
+      "result": "reg",
+      "home": "WPG",
+      "away": "DAL",
+      "teams": {
+        "WPG": {
+          "p": [
+            1,
+            2,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 4,
+          "ga": 2
+        },
+        "DAL": {
+          "p": [
+            1,
+            0,
+            1
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 4
+        }
+      }
+    },
+    {
+      "game_id": "20261219_SJS_VAN",
+      "status": "final",
+      "result": "reg",
+      "home": "VAN",
+      "away": "SJS",
+      "teams": {
+        "VAN": {
+          "p": [
+            0,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 1,
+          "ga": 2
+        },
+        "SJS": {
+          "p": [
+            1,
+            1,
+            0
+          ],
+          "ot": null,
+          "so": null,
+          "gf": 2,
+          "ga": 1
+        }
+      }
+    }
+  ],
+  "skipped": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "pick_20261222_212033",
+  "timestamp": "2026-12-22T21:20:33-05:00",
+  "game": "LAK@MIN",
+  "pick": "LAK",
+  "market": "puck_line",
+  "line": -1.5,
+  "odds": 108,
+  "price_limit": 0.53,
+  "count": 9,
+  "stake": 5,
+  "source": "coach",
+  "notes": "Live hedge 1/3: MIN trailing 3-5 early P2 (17:47, shots LAK 13-MIN 11); LAK ML over cap, LAK -1.5 yes_ask 0.48 (+108) on KXNHLSPREAD-26DEC22LAMIN-LA2 (needs LAK win by 2+)"
+}

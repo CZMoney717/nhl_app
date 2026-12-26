@@ -1,0 +1,14 @@
+{
+  "id": "20261215_195004_BUF",
+  "timestamp": "2026-12-15T19:50:04-05:00",
+  "game": "CGY@BUF",
+  "pick": "BUF",
+  "market": "puck_line",
+  "line": -1.5,
+  "odds": -100,
+  "price_limit": 0.55,
+  "count": 9,
+  "stake": 5,
+  "source": "coach",
+  "notes": "Resubmitting action 1/3 (pick_20261215_193907 was rejected by the watcher: file-sync deadlock, never placed). BUF up 1-0, shots 14-4. yes_ask 0.50, ticker KXNHLSPREAD-26DEC15CGYBUF-BUF2"
+}

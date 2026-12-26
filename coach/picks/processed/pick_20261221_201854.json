@@ -1,0 +1,14 @@
+{
+  "id": "pick_20261221_201854",
+  "timestamp": "2026-12-21T20:18:54-05:00",
+  "game": "STL@FLA",
+  "pick": "STL",
+  "market": "puck_line",
+  "line": -1.5,
+  "odds": 108,
+  "price_limit": 0.53,
+  "count": 9,
+  "stake": 5,
+  "source": "coach",
+  "notes": "Live hedge 3/3: FLA down 4-2 P2 10:17 (SOG STL 13-FLA 20); STL ML 0.71 over cap, taking STL -1.5 (needs STL win by 2+) to hedge pregame + 2 live FLA positions. yes_ask 0.48, ticker KXNHLSPREAD-26DEC21STLFLA-STL2"
+}

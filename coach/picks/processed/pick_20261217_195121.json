@@ -1,0 +1,14 @@
+{
+  "id": "pick_20261217_195121",
+  "timestamp": "2026-12-17T19:51:21-05:00",
+  "game": "DET@WSH",
+  "pick": "DET",
+  "market": "puck_line",
+  "line": -1.5,
+  "odds": -104,
+  "price_limit": 0.56,
+  "count": 8,
+  "stake": 5,
+  "source": "coach",
+  "notes": "Hedge 2/3 after P1 end: DET leads 2-0 (SOG 8-6), WSH down 2 goals; DET ML too juiced (-285), taking DET -1.5 at yes_ask 0.51 (KXNHLSPREAD-26DEC17DETWSH-DET2)"
+}

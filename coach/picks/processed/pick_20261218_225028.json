@@ -1,0 +1,14 @@
+{
+  "id": "pick_20261218_225028",
+  "timestamp": "2026-12-18T22:50:28-05:00",
+  "game": "CAR@COL",
+  "pick": "COL",
+  "market": "puck_line",
+  "line": -1.5,
+  "odds": 150,
+  "price_limit": 0.44,
+  "count": 11,
+  "stake": 5,
+  "source": "coach",
+  "notes": "Hedge on sharp adverse P2 swing entering P3 (COL took 2-1 lead at 16:13 EV and closed P2 on 9-2 shot run to erase CAR 19-12 SOG edge, now 21-21); COL ML 0.72 too pricey, taking COL -1.5 at yes_ask 0.40 (+150). Ticker: KXNHLSPREAD-26DEC18CARCOL-COL2"
+}

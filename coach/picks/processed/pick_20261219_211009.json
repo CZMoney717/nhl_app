@@ -1,0 +1,14 @@
+{
+  "id": "pick_20261219_211009",
+  "timestamp": "2026-12-19T21:10:09-05:00",
+  "game": "STL@WSH",
+  "pick": "STL",
+  "market": "puck_line",
+  "line": -1.5,
+  "odds": 186,
+  "price_limit": 0.39,
+  "count": 12,
+  "stake": 5,
+  "source": "coach",
+  "notes": "Live Hedge 3/3: STL takes 2-1 lead in P3 (13:44), outshooting WSH 4-0 in P3; WSH ML dropped from 0.59 to 0.3100. STL ML 0.7000 above 0.60 cap; hedge STL -1.5 at yes_ask 0.35 (+186) | KXNHLSPREAD-26DEC19STLWSH-STL2"
+}

@@ -1,0 +1,87 @@
+NHL Project — Consensus Tables (system only: User + CS Dan + Mo-Dan)
+Degen excluded from agreement count.
+
+================================================
+Nov 17
+================================================
+(Partial — full slate not fully logged in this thread)
+- TB -1½ +162 (User + CS + Mo) — 3-way
+- MIN -1½ +125 (User + CS + Mo) — 3-way
+- Others solo or incomplete
+
+================================================
+Nov 19
+================================================
+(Partial)
+- OTT -1½ +163 (User + CS) — 2-way
+- COL -1½ +181 (CS) — solo
+- MIN -2.5 alt (User + Mo) — 2-way
+
+================================================
+Nov 21
+================================================
+(Partial)
+- NYI -1½ +200 (User + CS + Mo) — 3-way
+- OTT -1½ +157 (CS) — solo
+
+================================================
+Nov 22
+================================================
+- TBL -1½ +124 (User + CS + Mo) — 3-way
+- CHI -1½ +220 (User + Mo) — 2-way
+- DAL -2.5 (User) — solo
+- STL -1½ (User) — solo
+
+================================================
+Nov 23
+================================================
+- OTT -1½ +121 (User + CS + Mo) — 3-way
+- NJD -1½ +125 (CS) — solo
+- NYI -1½ +165 (User + CS + Mo) — 3-way
+- MIN -1½ +127 (User + CS + Mo) — 3-way
+
+================================================
+Nov 25
+================================================
+- COL -1½ +190 (User + CS + Mo) — 3-way
+- CAR -1½ +190 (CS) — solo
+- MIN -1½ +170 (User + CS) — 2-way
+
+================================================
+Nov 27
+================================================
+- DET -1½ +235 (User + Mo) — 2-way
+- OTT -1½ +250 (User + Mo) — 2-way
+- BUF -1½ +163 (User + CS + Mo) — 3-way
+
+================================================
+Nov 28
+================================================
+- COL -2.5 +175 (User + Mo) — 2-way
+- DET -1½ +235 (User + CS) — 2-way
+- STL -1½ +220 (User) — solo
+- FLA ML -105 (User + CS) — 2-way
+- UTA ML +128 (User) — solo
+
+================================================
+Nov 30
+================================================
+- CAR -1½ +130 (User + CS + Mo) — 3-way
+- PIT -1½ +210 (User + Mo) — 2-way
+- OTT -1½ +180 (Mo) — solo
+
+================================================
+Dec 1
+================================================
+- COL -1½ +190 (User + CS + Mo) — 3-way
+- DET -1½ +171 (User + CS) — 2-way
+- WAS -2½ +132 (User + Mo) — 2-way
+- NJ -2½ +170 (User + Mo) — 2-way
+- DAL -1½ +152 (User) — solo
+
+================================================
+Notes
+- Tables built from daily meeting records in this thread.
+- Early November days are incomplete (full bot cards not always captured).
+- Degen picks are tracked separately and not counted in the agreement column.
+- Use this as the starting historical set for Coach grading.

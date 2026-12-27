@@ -1,0 +1,5 @@
+date,game,pick,market,line,odds,stake,result,profit
+2026-12-14,BUF@OTT,OTT,live_puck_line,-1.5,+108,25,L,-25.00
+2026-12-14,FLA@PHI,PHI,live_puck_line,-1.5,-133,25,L,-25.00
+2026-12-14,FLA@PHI,FLA,live_moneyline,,-113,25,L,-25.00
+2026-12-14,EDM@MTL,MTL,live_puck_line,-1.5,-156,25,W,+16.03

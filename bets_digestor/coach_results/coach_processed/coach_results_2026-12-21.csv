@@ -1,0 +1,9 @@
+date,game,pick,market,line,odds,stake,result,profit
+2026-12-21,WSH@TOR,WSH,puck_line,-1.5,+178,25,W,+44.50
+2026-12-21,STL@FLA,FLA,puck_line,-1.5,+122,25,L,-25.00
+2026-12-21,CBJ@PHI,PHI,puck_line,-1.5,+257,25,L,-25.00
+2026-12-21,CAR@VGK,CAR,puck_line,-1.5,+163,25,L,-25.00
+2026-12-21,STL@FLA,FLA,live_puck_line,-1.5,+127,25,L,-25.00
+2026-12-21,STL@FLA,FLA,live_moneyline,,-108,25,L,-25.00
+2026-12-21,STL@FLA,STL,live_puck_line,-1.5,+108,25,W,+27.00
+2026-12-21,CAR@VGK,VGK,live_puck_line,-2.5,-150,25,W,+16.67

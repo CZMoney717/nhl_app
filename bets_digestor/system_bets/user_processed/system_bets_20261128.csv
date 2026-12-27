@@ -1,0 +1,6 @@
+date,game,pick,market,line,odds,stake,result,profit
+2026-11-28,WSH@STL,STL,puck_line,-1.5,+220,25,L,-25
+2026-11-28,NSH@DET,DET,puck_line,-1.5,+235,25,L,-25
+2026-11-28,UTA@DAL,UTA,moneyline,,+128,25,L,-25
+2026-11-28,TBL@FLA,FLA,moneyline,,-105,26,L,-26
+2026-11-28,SJS@COL,COL,alt_puck_line,-2.5,+175,25,W,43.75

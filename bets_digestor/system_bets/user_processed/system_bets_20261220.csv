@@ -1,0 +1,4 @@
+date,game,pick,market,line,odds,stake,result,pnl
+2026-12-20,ANA@EDM,EDM,puck_line,-1.5,+170,25,loss,-25.00
+2026-12-20,PHI@BOS,PHI,alt_puck_line,-1.5,+175,25,win,43.75
+2026-12-20,DAL@WPG,WPG,alt_puck_line,-1.5,+225,25,loss,-25.00

@@ -1,0 +1,8 @@
+date,game,pick,market,line,odds,stake,result,profit
+2026-12-15,FLA@BOS,FLA,puck_line,-1.5,+210,25,loss,-25.00
+2026-12-15,SEA@NSH,NSH,puck_line,-1.5,+115,25,loss,-25.00
+2026-12-15,NYI@UTA,UTA,puck_line,-1.5,+195,25,loss,-25.00
+2026-12-15,CAR@CBJ,CAR,alt_puck_line,-2.5,+175,25,win,43.75
+2026-12-15,NYR@NJD,NJD,alt_puck_line,-2.5,+185,25,loss,-25.00
+2026-12-15,LAK@DET,LAK,alt_puck_line,-1.5,+175,25,loss,-25.00
+2026-12-15,CGY@BUF,BUF,puck_line,-1.5,+152,25,loss,-25.00

@@ -1,0 +1,6 @@
+date,game,pick,market,line,odds,stake,result,profit
+2026-12-10,PIT@FLA,FLA,puck_line,-1.5,+140,25,win,35.00
+2026-12-10,STL@UTA,STL,moneyline,,+120,25,loss,-25.00
+2026-12-10,WSH@SEA,WSH,puck_line,-1.5,+135,25,win,33.75
+2026-12-10,CHI@WPG,WPG,alt_puck_line,-2.5,+205,25,win,51.25
+2026-12-10,NSH@VAN,NSH,alt_puck_line,-2.5,+160,25,win,40.00

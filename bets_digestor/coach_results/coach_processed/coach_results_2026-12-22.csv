@@ -1,0 +1,9 @@
+date,game,pick,market,line,odds,stake,result,profit
+2026-12-22,NJD@NYR,NJD,puck_line,-1.5,+163,25,L,-25.00
+2026-12-22,TOR@DET,DET,puck_line,-1.5,+163,25,W,+40.75
+2026-12-22,LAK@MIN,MIN,puck_line,-1.5,+133,25,L,-25.00
+2026-12-22,SJS@SEA,SJS,puck_line,-1.5,+203,25,W,+50.75
+2026-12-22,TOR@DET,DET,live_puck_line,-2.5,-117,25,W,+21.37
+2026-12-22,NJD@NYR,NYR,live_puck_line,-1.5,-156,25,L,-25.00
+2026-12-22,LAK@MIN,LAK,live_puck_line,-1.5,+108,25,W,+27.00
+2026-12-22,SJS@SEA,SEA,live_puck_line,-1.5,+138,25,L,-25.00

@@ -1,0 +1,7 @@
+date,game,pick,market,line,odds,stake,result,profit
+2026-12-01,CGY@DET,DET,puck_line,-1.5,+171,25,L,-25
+2026-12-01,VAN@WSH,WSH,alt_puck_line,-2.5,+132,25,W,33.00
+2026-12-01,SJS@NJD,NJD,alt_puck_line,-2.5,+170,25,W,42.50
+2026-12-01,COL@BOS,COL,puck_line,-1.5,+190,25,W,47.50
+2026-12-01,VAN@WSH,WSH,live_alt_puck_line,-2.5,+161,25,W,40.25
+2026-12-01,COL@BOS,COL,live_puck_line,-1.5,+234,25,W,58.50
